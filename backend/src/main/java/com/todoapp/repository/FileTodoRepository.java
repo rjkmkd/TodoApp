@@ -142,7 +142,6 @@ public class FileTodoRepository implements TodoRepository {
             try {
                 Files.deleteIfExists(tempFile);
             } catch (IOException ignored) {
-                // Best effort cleanup of temporary file
             }
             throw new StorageException("Failed to write todos to storage file: " + storagePath, e);
         }
